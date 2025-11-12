@@ -47,7 +47,7 @@ int	exec(int ac, char **av, char **env, int has_pipe)
 		if (!strcmp(cmd, "cd"))
 			exit(ft_cd(ac, av[1]));
 		if (execve(cmd, av, env) == -1)
-			(ft_err("error: cannot cannot execute "), ft_err(cmd), ft_err("\n"), exit(1));
+			(ft_err("error: cannot execute "), ft_err(cmd), ft_err("\n"), exit(1));
 	}
 	waitpid(pid, &status, 0);
 	ft_pipe(has_pipe, fd, 0);
